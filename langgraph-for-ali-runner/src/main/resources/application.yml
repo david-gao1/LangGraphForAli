@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: LangGraphForAli
+
+# When you later start using DashScope LLMs:
+# spring:
+#   ai:
+#     dashscope:
+#       api-key: ${DASHSCOPE_API_KEY:}
+
